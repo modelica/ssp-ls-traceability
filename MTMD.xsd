@@ -124,7 +124,7 @@
                 <xs:element name="DesignPhase" minOccurs="0">
                     <xs:annotation>
                         <xs:documentation xml:lang="en">
-                            This element specifies the Specification Phase of the overall Modeling Task.
+                            This element specifies the Design Phase of the overall Modeling Task.
                         </xs:documentation>
                     </xs:annotation>
                     <xs:complexType>
@@ -149,7 +149,7 @@
                                 <xs:annotation>
                                     <xs:documentation xml:lang="en">
                                         In this step the design specification for the modeling and simulation environment is
-                                        derived from the requirements. This can also be seen as the designi
+                                        derived from the requirements. This can also be seen as the design
                                         specification for the architecture of the modeling and simulation environment
                                         (structure, interfaces, modules, workflow and data flow).
                                     </xs:documentation>
@@ -307,7 +307,7 @@
             <xs:attribute name="version" use="required">
                 <xs:annotation>
                     <xs:documentation xml:lang="en">
-                        Version of STMD format, 1.0.0 for this release.
+                        Version of MTMD format, 1.0.0 for this release.
                     </xs:documentation>
                 </xs:annotation>
                 <xs:simpleType>
@@ -321,7 +321,7 @@
                     <xs:documentation xml:lang="en">
                         This attribute gives the modeling task a name, which can be used
                         for purposes of presenting the modeling task to the user, e.g.
-                        when selecting individual variant STMDs from an SSP.
+                        when selecting individual variant MTMDs from an SSP.
                     </xs:documentation>
                 </xs:annotation>
             </xs:attribute>
@@ -330,7 +330,7 @@
             <xs:attribute name="GUID" type="xs:string" use="required">
                 <xs:annotation>
                     <xs:documentation xml:lang="en">
-                        GUID identifier of this STMD file. Must be globally unique and MUST
+                        GUID identifier of this MTMD file. Must be globally unique and MUST
                         change, whenever a new file with differing information is written.
                     </xs:documentation>
                 </xs:annotation>

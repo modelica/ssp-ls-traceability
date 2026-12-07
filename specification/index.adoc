@@ -32,8 +32,10 @@ include::6___dtmd.adoc[]
 
 include::7___stmd.adoc[]
 
-include::8___srmd.adoc[]
+include::8___mtmd.adoc[]
 
-include::9___packaging.adoc[]
+include::9___srmd.adoc[]
 
-include::10___literature.adoc[]
+include::10___packaging.adoc[]
+
+include::11___literature.adoc[]

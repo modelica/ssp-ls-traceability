@@ -30,17 +30,19 @@ D**ecision **T**ask **M**eta **D**ata **(DTMD):: XML format representing process
 
 S**imulation **T**ask **M**eta **D**ata **(STMD):: XML format representing process-relevant information to the Credible Simulation Process (see <<sec-stmdintroduction>> for an introduction and <<sec-stmd>> for the detailed specification).
 
-A third XML format defined by the SSP Layered Standard Traceability is:
+M**odeling **T**ask **M**eta **D**ata **(MTMD):: XML format representing process-relevant information to the Credible Modeling Process, i.e. the development of a simulation model commissioned by a Credible Simulation Process (see <<sec-mtmdintroduction>> for an introduction and <<sec-mtmd>> for the detailed specification).
+
+A fourth XML format defined by the SSP Layered Standard Traceability is:
 
 S**imulation **R**esource **M**eta **D**ata **(SRMD):: XML format representing metadata for resources (see <<sec-srmdintroduction>> for an introduction and <<sec-srmd>> for the detailed specification).
 
-In order to use recurring description elements consistently, they have been defined in a separate XML Schema that is referenced by the three XML Schemas mentioned above.
-As a result, these description elements are also available in the DTMD XML Schema, the STMD XML Schema, and the SRMD XML Schema. The XML Schema for common content is named
+In order to use recurring description elements consistently, they have been defined in a separate XML Schema that is referenced by the four XML Schemas mentioned above.
+As a result, these description elements are also available in the DTMD XML Schema, the STMD XML Schema, the MTMD XML Schema, and the SRMD XML Schema. The XML Schema for common content is named
 
-S**imulation **T**raceability **C**ommon **(STC):: XML Schema representing recurring description elements of the other tree XML Schemas(see <<sec-stcintroduction>> for an introduction and <<sec-stc>> for the detailed specification).
+S**imulation **T**raceability **C**ommon **(STC):: XML Schema representing recurring description elements of the other four XML Schemas (see <<sec-stcintroduction>> for an introduction and <<sec-stc>> for the detailed specification).
 
 
-XML files that are compatible with the DTMD or STMD XML Schema are referred to as **GlueParticle files.**
+XML files that are compatible with the DTMD, STMD or MTMD XML Schema are referred to as **GlueParticle files.**
 SRMD data format instances **are not** referred to as GlueParticle files.
 The STC data format is never instantiated as an individual XML file. 
 
@@ -103,6 +105,19 @@ See <<sec-stmd>> for a detailed specification of the STMD GlueParticle file stru
 .Simulation Task Meta Data: Brief XML Schema structure
 image::STMDBriefSchema.png[]
 
+[#sec-mtmdintroduction]
+=== Modeling Task Meta Data
+
+<<im-mtmdbriefschema>> shows the top-level structure of the MTMD XML Schema, which is the structural definition for MTMD GlueParticle files.
+The structure of an MTMD GlueParticle represents all five phases of the Credible Modeling Process, i.e. the analysis, requirements, design, implementation and fulfillment phase, and, as further specified in <<sec-mtmd>>, each element representing a phase has a phase-specific substructure, that represents the process steps within the phase.
+A modeling task is typically commissioned by a simulation task: When the models required for a Credible Simulation Process are not yet available or need to be adapted, their development is documented in a separate MTMD GlueParticle, whose requirements and objectives are derived from the commissioning STMD GlueParticle and whose fulfillment is decided in coordination with it.
+See <<sec-mtmd>> for a detailed specification of the MTMD GlueParticle file structure.
+
+// TODO: Create figure MTMDBriefSchema.png
+[#im-mtmdbriefschema]
+.Modeling Task Meta Data: Brief XML Schema structure
+image::MTMDBriefSchema.png[]
+
 [#sec-srmdintroduction]
 === Simulation Resource Meta Data
 
@@ -125,7 +140,7 @@ A common set of core simulation model metadata has been defined under the name "
 [#sec-stcintroduction]
 === Simulation Traceability Common
 
-The STC XML Schema defines a set of elements reused by the other three XML Schema files for multi-instanced information blocks.
+The STC XML Schema defines a set of elements reused by the other four XML Schema files for multi-instanced information blocks.
 See <<sec-stc>> for a detailed specification of the STC elements.
 
 [#sec-ssplayeredstandard]
