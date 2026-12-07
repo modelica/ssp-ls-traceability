@@ -12,8 +12,8 @@
 :stem: latexmath
 :source-highlighter: highlightjs
 :nofooter:
-:revdate: 2025-08-29
-:revnumber: 1.0
+:revdate: 2027-XX-XX
+:revnumber: 1.1
 :icons: font
 
 include::0___preamble.adoc[]
