@@ -3,7 +3,7 @@
 
 The __Modeling Task Meta Data__ file (short: MTMD file) is an implementation of a GlueParticle for modeling tasks. It is specified to support traceability, quality assurance and re-usability for modeling tasks in terms of a credible modeling process, which is commissioned by and coordinated with the higher-level Credible Simulation Process as it is specified in <<CSP>>. The following sub-chapters describe the structure of an MTMD file.
 
-[#im-crediblemodelingprocess]
+[#im-mtmdcrediblemodelingprocess]
 .Credible Modeling Process
 image::CredibleModelingProcess.png[]
 

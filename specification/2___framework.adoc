@@ -13,10 +13,13 @@ When a __Credible Decision Process__ identifies the need for a simulation, a __S
 The result of a __Credible Simulation Process__, i.e. the simulation results, is then delivered to the triggering __Credible Decision Process.__
 This information transfer is referred to as __Simulation Delivery__ in <<im-crediblesimulationprocessframework>>.
 
+In the same way, when a __Credible Simulation Process__ requires simulation models that are not yet available or need to be adapted, a __Modeling Request__ is made and a __Credible Modeling Process__ is initiated.
+The resulting models are delivered back to the triggering __Credible Simulation Process__ by a __Modeling Delivery__ (see <<im-crediblemodelingprocess>>).
+
 For more information on the processes of the Credible Simulation Process Framework, see Appendix Part H of the prostep ivip SmartSE Recommendation v3 (<<CSP>>).
 
 __Note: The Credible Simulation Process Framework actually includes more than just Credible Decision Process and Credible Simulation Process.
-However, the SSP Layered Standard Traceability currently only supports traceability with respect to the Credible Decision Process and the Credible Simulation Process.__
+However, the SSP Layered Standard Traceability currently only supports traceability with respect to the Credible Decision Process, the Credible Simulation Process and the Credible Modeling Process.__
 
 [#im-crediblesimulationprocessframework]
 .Credible Simulation Process Framework
@@ -76,3 +79,27 @@ Evaluation:: The purpose of this phase is to evaluate the simulation results, i.
 Fulfillment:: The purpose of this phase is to confirm that the simulation results meet the original objectives of the simulation task.
 
 For more information on the Credible Simulation Process, see <<CSP>>.
+
+[#sec-crediblemodelingprocess]
+=== Credible Modeling Process
+
+The Credible Modeling Process as part of the Credible Simulation Process Framework consists of five successive phases starting with the analysis of the modeling task through the definition of modeling requirements, the design specification and the implementation and validation of the simulation model until the decision is made whether the developed model meets the requirements and objectives of the modeling task and thus the modeling task can be completed.
+The Credible Modeling Process is triggered and initiated by a Modeling Request from a Credible Simulation Process, typically from its design or implementation phase, and ends with the Modeling Delivery back to it. <<im-crediblemodelingprocess>> illustrates this process.
+
+[#im-crediblemodelingprocess]
+.Credible Modeling Process
+image::CredibleModelingProcess.png[]
+
+The phases of the Credible Modeling Process are:
+
+Analysis of Modeling Task:: In this phase, the information from the higher-level Credible Simulation Process, provided as a Modeling Request, is analyzed and the general requirements and objectives of the modeling task, e.g. KPIs and other criteria, are derived from it.
+
+Definition of Modeling Requirements:: In this phase, the requirements of the modeling task are broken down into the individual requirements for the simulation model, its parameters, the simulation environment, the simulation integration and the test cases, and the requirements for quality assurance are formulated in detail.
+
+Design Specification:: The purpose of this phase is to create all the specifications needed to implement and validate the simulation model, including the architecture of the modeling and simulation environment and the integration of the model with its parametrization and tests.
+
+Implementation:: The purpose of this phase is to implement and integrate the simulation model, its parametrization, the test cases and the simulation environment as specified in the design specifications, to perform quality assurance and to derive a verdict on the quality of the resulting simulation setup.
+
+Fulfillment:: The purpose of this phase is to decide, in coordination with the triggering Credible Simulation Process, whether the requirements and objectives of the modeling task have been fulfilled.
+
+For more information on the Credible Modeling Process, see <<CSP>>.
