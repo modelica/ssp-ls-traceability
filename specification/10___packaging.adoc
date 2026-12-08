@@ -37,7 +37,7 @@ Those cases will be recognizable by the content of the DTMD/STMD/MTMD file.
 Any DTMD-based package MUST include an DTMD XML file under the `extra/org.ssp-standard.ssp-traceability.stmd/DecisionTask.dtmd` name.
 The file MUST be a valid DTMD file according to the specification below.
 
-A Decision Task Meta Data file (DTMD, file extension .stmd, MIME type
+A Decision Task Meta Data file (DTMD, file extension .dtmd, MIME type
 `application/x-dtmd-decisiontask`) MUST be a well-formed XML 1.0
 [XML10] file that conforms to the DTMD.xsd XML Schema distributed as
 part of this standard.  The file MUST use the UTF-8 encoding.
@@ -49,7 +49,7 @@ element, which gives overall information about the decision task
 described in this DTMD file.
 
 The DTMD file CAN reference any system structure descriptions that the
-simulation task is intended to use through `Resource` elements with the
+decision task is intended to use through `Resource` elements with the
 attribute `source` providing the URI to the SSD file. The relative URI
 resolution mechanisms are the same as for SSP generally, so that the
 URI will be resolved against the URI of the DTMD file as a base URI.
@@ -57,7 +57,7 @@ URI will be resolved against the URI of the DTMD file as a base URI.
 Hence a reference to the main SSD of an SSP package will be specified
 as
 
-`<stmd:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
+`<stc:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
 
 due to the relative location of the DTMD file.
 
@@ -69,8 +69,8 @@ elements if the meta data is only used in a meta data role.
 If meta data is intended to be carried in the purely SSP subset of the
 SSP package, then the following sections apply.
 
-The MIME type of STMD files is `application/x-dtmd-decisiontask`, the
-file name extension is `.stmd`.
+The MIME type of DTMD files is `application/x-dtmd-decisiontask`, the
+file name extension is `.dtmd`.
 
 === STMD File
 
@@ -97,7 +97,7 @@ URI will be resolved against the URI of the STMD file as a base URI.
 Hence a reference to the main SSD of an SSP package will be specified
 as
 
-`<stmd:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
+`<stc:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
 
 due to the relative location of the STMD file.
 
