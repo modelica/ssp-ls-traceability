@@ -26,7 +26,7 @@ However, the SSP Layered Standard Traceability currently only supports traceabil
 image::CredibleSimulationProcessFramework.png[]
 
 [#sec-credibledecisionprocess]
-=== Credible Decision Process
+=== Credible Decision Process (CDP)
 
 The Credible Decision Process as part of the Credible Simulation Process Framework consists of five successive phases, starting with the analysis of the decision to be made through the preparation of the decision and up the actual decision itself.
 The preparation includes all activities necessary to obtain and evaluate the information on which the decision will be based.
@@ -52,7 +52,7 @@ Fulfillment:: The purpose of this phase is to decide whether the results fulfill
 For more information on the Credible Decision Process, see <<CSP>>.
 
 [#sec-crediblesimulationprocess]
-=== Credible Simulation Process
+=== Credible Simulation Process (CSP)
 
 The Credible Simulation Process as part of the Credible Simulation Process Framework consists of seven successive phases starting with the analysis of the simulation task through stages of simulation preparation, simulation execution and evaluation of simulation results until the decision is made whether the simulation results meet the simulation objectives and thus the simulation task can be completed.
 The Credible Simulation Process is triggered and initiated by a Simulation Request. <<im-crediblesimulationprocess>> illustrates this process.
@@ -81,10 +81,16 @@ Fulfillment:: The purpose of this phase is to confirm that the simulation result
 For more information on the Credible Simulation Process, see <<CSP>>.
 
 [#sec-crediblemodelingprocess]
-=== Credible Modeling Process
+=== Credible Modeling Process (CMP)
 
-The Credible Modeling Process as part of the Credible Simulation Process Framework consists of five successive phases starting with the analysis of the modeling task through the definition of modeling requirements, the design specification and the implementation and validation of the simulation model until the decision is made whether the developed model meets the requirements and objectives of the modeling task and thus the modeling task can be completed.
-The Credible Modeling Process is triggered and initiated by a Modeling Request from a Credible Simulation Process, typically from its design or implementation phase, and ends with the Modeling Delivery back to it. <<im-crediblemodelingprocess>> illustrates this process.
+The Credible Simulation Process (CSP) provides the overall framework for conducting credible simulations. The specification and development of simulation models, their parameterization, 
+testing and the supporting tool environment can either be integral parts of the CSP or be organized as separate sub-processes, referred to as the Credible Modeling Process (CMP).
+
+A separate CMP is initiated by and coordinated with the higher-level CSP. It is particularly useful when modeling activities are performed independently of a specific simulation task, 
+when responsibilities are distributed between different partners (e.g. client and contractor), or when models are developed and qualified for reuse in model libraries.
+
+The CMP provides a structured approach to specifying, developing, testing and qualifying simulation models. It ensures traceability between modeling requirements, 
+modeling activities and the resulting models, which are subsequently used within the CSP.
 
 [#im-crediblemodelingprocess]
 .Credible Modeling Process
