@@ -96,9 +96,9 @@ It provides a structured approach to ensuring that models meet defined requireme
 A dedicated CMP is particularly useful in the following scenarios:
 
 * *Collaboration between partners:* Modeling activities are commissioned by a client and performed by a contractor or another partner. The CMP provides a common framework for specifying requirements, documenting activities and verifying the delivered modeling results.
-* *Model development independent of a specific simulation task:* Models are developed, maintained or qualified in advance and can subsequently be used in different simulation projects.
-* *Model libraries and model reuse:* Models are created, managed and qualified for repeated use. The CMP provides the information needed to assess their characteristics, quality and suitability for a particular application.
 * *Separation of responsibilities:* Modeling activities and simulation activities are performed by different organizational units, partners or tool environments and therefore require a clearly defined interface and traceability.
+* *Model libraries and model reuse:* Models are created, managed and qualified for repeated use. The CMP provides the information needed to assess their characteristics, quality and suitability for a particular application.
+* *Model development independent of a specific simulation task:* Models are developed, maintained or qualified in advance and can subsequently be used in different simulation projects.
 
 [#im-cmpscenarios]
 .Credible Modeling Process application scenarios
