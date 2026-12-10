@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 458" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="arr-teal" markerWidth="7" markerHeight="7" refX="8" refY="5" viewBox="0 0 10 10" orient="auto">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#0B4A50" stroke="#0B4A50" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-gray" markerWidth="7" markerHeight="7" refX="8" refY="5" viewBox="0 0 10 10" orient="auto">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#6F8F92" stroke="#6F8F92" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Header -->
+  <g>
+    <text x="40" y="31" font-size="12" font-weight="bold" fill="#0B4A50">Scenarios for a dedicated CMP</text>
+  </g>
+
+  <!-- Legend -->
+  <g>
+    <rect x="330" y="14" width="310" height="24" fill="#F5F5F5" stroke="#BBBBBB"/>
+    <polygon points="340,20 356,20 361,26 356,32 340,32" fill="#A7C4C6"/>
+    <text x="366" y="29" font-size="8.5" fill="#0B4A50">CSP</text>
+    <polygon points="396,20 412,20 417,26 412,32 396,32" fill="#0B4A50"/>
+    <text x="422" y="29" font-size="8.5" fill="#0B4A50">CMP</text>
+    <line x1="456" y1="26" x2="480" y2="26" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+    <text x="486" y="29" font-size="8.5" fill="#0B4A50">request / delivery</text>
+    <line x1="570" y1="26" x2="592" y2="26" stroke="#B9814F" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <text x="598" y="29" font-size="8.5" fill="#0B4A50">interface</text>
+  </g>
+
+  <!-- ============ Panel 1: Collaboration between partners ============ -->
+  <g transform="translate(40,50)">
+    <rect x="0" y="0" width="292" height="176" fill="#F4F6F6" stroke="#A7C4C6"/>
+    <g>
+      <rect x="0" y="0" width="292" height="22" fill="#A7C4C6"/>
+      <text x="12" y="15" font-size="10.5" font-weight="bold" fill="#0B4A50">1  Collaboration between partners</text>
+    </g>
+
+    <g>
+      <rect x="14" y="32" width="84" height="82" rx="3" fill="#FFFFFF" stroke="#7FA5A8" stroke-width="1.2"/>
+      <text x="56" y="47" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">Client</text>
+      <polygon points="22,54 82,54 90,66 82,78 22,78" fill="#A7C4C6"/>
+      <text x="54" y="69.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">CSP</text>
+      <text x="56" y="92" font-size="8.5" text-anchor="middle" fill="#4F7377">commissions</text>
+      <text x="56" y="103" font-size="8.5" text-anchor="middle" fill="#4F7377">modeling</text>
+    </g>
+
+    <g>
+      <rect x="194" y="32" width="84" height="82" rx="3" fill="#FFFFFF" stroke="#0B4A50" stroke-width="1.2"/>
+      <text x="236" y="47" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">Contractor</text>
+      <polygon points="202,54 262,54 270,66 262,78 202,78" fill="#0B4A50"/>
+      <text x="234" y="69.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#FFFFFF">CMP</text>
+      <text x="236" y="92" font-size="8.5" text-anchor="middle" fill="#4F7377">performs</text>
+      <text x="236" y="103" font-size="8.5" text-anchor="middle" fill="#4F7377">modeling</text>
+    </g>
+
+    <g>
+      <line x1="98" y1="66" x2="194" y2="66" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+      <text x="146" y="60" font-size="8.5" font-style="italic" text-anchor="middle" fill="#0B4A50">Modeling Request</text>
+    </g>
+    <g>
+      <line x1="194" y1="98" x2="98" y2="98" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+      <text x="146" y="92" font-size="8.5" font-style="italic" text-anchor="middle" fill="#0B4A50">Modeling Delivery</text>
+    </g>
+
+    <g>
+      <rect x="14" y="126" width="264" height="38" rx="3" fill="#F8EFE8" stroke="#DCBFA9" stroke-width="1.2"/>
+      <text x="146" y="141" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#7A4E2D">CMP as the common framework</text>
+      <text x="146" y="154" font-size="8.5" text-anchor="middle" fill="#7A4E2D">requirements · documentation · verification</text>
+    </g>
+  </g>
+
+  <!-- ============ Panel 2: Independent of a specific simulation task ============ -->
+  <g transform="translate(348,242)">
+    <rect x="0" y="0" width="292" height="176" fill="#F4F6F6" stroke="#A7C4C6"/>
+    <g>
+      <rect x="0" y="0" width="292" height="22" fill="#A7C4C6"/>
+      <text x="12" y="15" font-size="10.5" font-weight="bold" fill="#0B4A50">4  Independent of a specific simulation task</text>
+    </g>
+
+    <g>
+      <polygon points="14,70 100,70 110,85 100,100 14,100" fill="#0B4A50"/>
+      <text x="60" y="88.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#FFFFFF">CMP</text>
+      <text x="14" y="61" font-size="8.5" fill="#4F7377">develop · maintain · qualify</text>
+    </g>
+
+    <g>
+      <rect x="130" y="66" width="50" height="38" rx="3" fill="#FFFFFF" stroke="#0B4A50" stroke-width="1.2"/>
+      <text x="155" y="82" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">Qualified</text>
+      <text x="155" y="93" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">model</text>
+    </g>
+
+    <line x1="110" y1="85" x2="130" y2="85" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+    <g>
+      <text x="242" y="40" font-size="8.5" text-anchor="middle" fill="#4F7377">simulation projects</text>
+      <polygon points="206,47 271,47 278,57 271,67 206,67" fill="#A7C4C6"/>
+      <text x="240" y="60.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">CSP A</text>
+    </g>
+    <g>
+      <polygon points="206,75 271,75 278,85 271,95 206,95" fill="#A7C4C6"/>
+      <text x="240" y="88.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">CSP B</text>
+    </g>
+    <g>
+      <polygon points="206,103 271,103 278,113 271,123 206,123" fill="#A7C4C6"/>
+      <text x="240" y="116.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">CSP C</text>
+    </g>
+
+    <path d="M180 85 L193 85 L193 57 L206 57" fill="none" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+    <path d="M180 85 L206 85" fill="none" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+    <path d="M180 85 L193 85 L193 113 L206 113" fill="none" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+    <g>
+      <line x1="14" y1="142" x2="278" y2="142" stroke="#6F8F92" stroke-width="1.2" marker-end="url(#arr-gray)"/>
+      <text x="14" y="158" font-size="8.5" fill="#4F7377">in advance, no specific task</text>
+      <text x="278" y="158" font-size="8.5" text-anchor="end" fill="#4F7377">used later, as needed</text>
+    </g>
+  </g>
+
+  <!-- ============ Panel 3: Model libraries and model reuse ============ -->
+  <g transform="translate(40,242)">
+    <rect x="0" y="0" width="292" height="176" fill="#F4F6F6" stroke="#A7C4C6"/>
+    <g>
+      <rect x="0" y="0" width="292" height="22" fill="#A7C4C6"/>
+      <text x="12" y="15" font-size="10.5" font-weight="bold" fill="#0B4A50">3  Model libraries and model reuse</text>
+    </g>
+
+    <g>
+      <polygon points="14,65 76,65 84,80 76,95 14,95" fill="#0B4A50"/>
+      <text x="47" y="83.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#FFFFFF">CMP</text>
+      <text x="49" y="109" font-size="8.5" text-anchor="middle" fill="#4F7377">create, manage,</text>
+      <text x="49" y="120" font-size="8.5" text-anchor="middle" fill="#4F7377">qualify</text>
+    </g>
+
+    <g>
+      <rect x="104" y="32" width="96" height="96" rx="3" fill="#FFFFFF" stroke="#0B4A50" stroke-width="1.2"/>
+      <text x="152" y="46" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">Model library</text>
+      <g>
+        <rect x="112" y="52" width="80" height="20" rx="2" fill="#E6EEEF" stroke="#7FA5A8"/>
+        <text x="152" y="65" font-size="8.5" text-anchor="middle" fill="#0B4A50">Model A + MTMD</text>
+      </g>
+      <g>
+        <rect x="112" y="76" width="80" height="20" rx="2" fill="#E6EEEF" stroke="#7FA5A8"/>
+        <text x="152" y="89" font-size="8.5" text-anchor="middle" fill="#0B4A50">Model B + MTMD</text>
+      </g>
+      <g>
+        <rect x="112" y="100" width="80" height="20" rx="2" fill="#E6EEEF" stroke="#7FA5A8"/>
+        <text x="152" y="113" font-size="8.5" text-anchor="middle" fill="#0B4A50">Model C + MTMD</text>
+      </g>
+    </g>
+
+    <line x1="84" y1="80" x2="104" y2="80" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+    <line x1="200" y1="80" x2="220" y2="80" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+
+    <g>
+      <polygon points="220,65 270,65 278,80 270,95 220,95" fill="#A7C4C6"/>
+      <text x="247" y="83.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">CSP</text>
+      <text x="249" y="109" font-size="8.5" text-anchor="middle" fill="#4F7377">assess,</text>
+      <text x="249" y="120" font-size="8.5" text-anchor="middle" fill="#4F7377">then reuse</text>
+    </g>
+
+    <g>
+      <rect x="14" y="138" width="264" height="28" rx="3" fill="#F8EFE8" stroke="#DCBFA9" stroke-width="1.2"/>
+      <text x="146" y="155" font-size="8.5" text-anchor="middle" fill="#7A4E2D"><tspan font-weight="bold">Assess each model:</tspan> characteristics · quality · suitability</text>
+    </g>
+  </g>
+
+  <!-- ============ Panel 4: Separation of responsibilities ============ -->
+  <g transform="translate(348,50)">
+    <rect x="0" y="0" width="292" height="176" fill="#F4F6F6" stroke="#A7C4C6"/>
+    <g>
+      <rect x="0" y="0" width="292" height="22" fill="#A7C4C6"/>
+      <text x="12" y="15" font-size="10.5" font-weight="bold" fill="#0B4A50">2  Separation of responsibilities</text>
+    </g>
+
+    <g>
+      <rect x="14" y="30" width="264" height="50" rx="3" fill="#FFFFFF" stroke="#7FA5A8" stroke-width="1.2"/>
+      <text x="24" y="43" font-size="8.5" fill="#4F7377">Simulation: unit, partner or tool environment A</text>
+      <polygon points="24,49 259,49 268,60 259,71 24,71" fill="#A7C4C6"/>
+      <text x="144" y="63.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0B4A50">Credible Simulation Process – CSP</text>
+    </g>
+
+    <g>
+      <rect x="14" y="118" width="264" height="50" rx="3" fill="#FFFFFF" stroke="#0B4A50" stroke-width="1.2"/>
+      <text x="24" y="131" font-size="8.5" fill="#4F7377">Modeling: unit, partner or tool environment B</text>
+      <polygon points="24,137 259,137 268,148 259,159 24,159" fill="#0B4A50"/>
+      <text x="144" y="151.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Credible Modeling Process – CMP</text>
+    </g>
+
+    <g>
+      <line x1="14" y1="98" x2="278" y2="98" stroke="#B9814F" stroke-width="1.6" stroke-dasharray="5 3"/>
+      <text x="146" y="111" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#7A4E2D">defined interface · traceability</text>
+    </g>
+
+    <g>
+      <line x1="60" y1="80" x2="60" y2="118" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+      <text x="67" y="92" font-size="8.5" font-style="italic" fill="#0B4A50">Modeling Request</text>
+    </g>
+    <g>
+      <line x1="232" y1="118" x2="232" y2="80" stroke="#0B4A50" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+      <text x="225" y="92" font-size="8.5" font-style="italic" text-anchor="end" fill="#0B4A50">Modeling Delivery</text>
+    </g>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyNTI5ZTdlOC03ZGY2LTRhZTctOTliYy1iMWJkYzAyZjYzMGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIBKgzWjFIfNyUEVVmxy+yYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyM2IwMjdlZi1kMThmLTRlM2QtOTQwZi1lNmU2ZDMxZjYwNDdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoIQSa7Miw5bkZV1t8S+rjQwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg9L/s+gk43gc2zfiPX1wa6NEU31GEwhzRN7IinqknZpWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIVfYQJBVAaT3WMq3dCckMQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJTx/WvR674BO9YX20unw7AT+YZlc0L1imj2e2Ko06ovZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSyWZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI1MjllN2U4LTdkZjYtNGFlNy05OWJjLWIxYmRjMDJmNjMwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjIzNWE3YWE4LThlMTctNDI4ZC1hY2UwLWQ5ZjhiNzU3NDZjOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD0v+z6CTjeBzbN+I9fXBro0RTfUYTCHNE3siKeqSdmlaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggj9ciR6+vuv41i+5W6RoBqFzuNEYQ90hFoGMFzNnOPmSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZGsjf9Qzs5/pUJWdoCHA6aYFXXG/GFsD6GXQzr8WB3h0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAymzsspxTLOV+LiYoecuaso6QjIQ/0y/stlC299AoWeH+H6Lib4YDYtKn5+l6Bg0i1AdTqJnzJieSTXhZ2wDLo=</c2pa:manifest></metadata></svg>

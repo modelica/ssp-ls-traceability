@@ -1,0 +1,255 @@
+[#sec-mtmd]
+== Modeling Task Meta Data File Format
+
+The __Modeling Task Meta Data__ file (short: MTMD file) is an implementation of a GlueParticle for modeling tasks. 
+It is specified to support traceability, quality assurance and reusability within a Credible Modeling Process (CMP), 
+which is commissioned by and coordinated with the higher-level Credible Simulation Process (CSP), as specified in <<CSP>>.
+The following sub-chapters describe the structure of an MTMD file.
+
+[#im-mtmdcrediblemodelingprocess]
+.Credible Modeling Process
+image::CredibleModelingProcess.png[]
+
+=== ModelingTaskMetaData
+
+The ModelingTaskMetaData element is the all enclosing top level XML element of MTMD files.
+
+// TODO: Create figure ModelingTaskMetaDataSchema.png
+[#im-modelingtaskmetadataschema]
+.ModelingTaskMetaData element structure and attributes
+image::ModelingTaskMetaDataSchema.png[]
+
+The ModelingTaskMetaData element is structured by following subordinated element.
+
+[#tb-modelingtaskmetadatasubelements]
+.ModelingTaskMetaData element structure
+[width="100%",options="header"]
+|===
+| Sub element name    | Optional / Mandatory | Details
+| GeneralInformation  | Optional             | <<sec-mtmdgeneralinformation>>
+| AnalysisPhase       | Optional             | <<sec-mtmdanalysisphase>>
+| RequirementsPhase   | Optional             | <<sec-mtmdrequirementsphase>>
+| DesignPhase         | Optional             | <<sec-mtmddesignphase>>
+| ImplementationPhase | Optional             | <<sec-mtmdimplementationphase>>
+| FulfillmentPhase    | Optional             | <<sec-mtmdfulfillmentphase>>
+| GElementCommon      | Mandatory            | <<sec-gelementcommon>>
+|===
+
+The ModelingTaskMetaData element is associated with the following attributes.
+
+[#tb-modelingtaskmetadataattributes]
+.ModelingTaskMetaData element attributes
+[width="100%",options="header"]
+|===
+| Attribute name        | Optional / Mandatory | Attribute description
+| version               | Mandatory            | Version of MTMD format, 1.0.0 for this release.
+| name                  | Mandatory            | This attribute gives the modeling task a name, which can be used for purposes of presenting the modeling task to the user, e.g. when selecting individual variant MTMDs from an SSP.
+| id                    | Optional             | This attribute gives the model element a file-wide unique id which can be referenced from other elements or via URI fragment identifier.
+| description           | Optional             | This attribute gives a human readable longer description of the model element, which can be shown to the user where appropriate.
+| author                | Optional             | This attribute gives the name of the author of this file's content.
+| fileversion           | Optional             | This attribute gives a version number for this file's content.
+| copyright             | Optional             | This attribute gives copyright information for this file's content.
+| license               | Optional             | This attribute gives license information for this file's content.
+| generatingTool        | Optional             | This attribute gives the name of the tool that generated this file.
+| generationDateAndTime | Optional             | This attribute gives the date and time this file was generated.
+| GUID                  | Mandatory            | GUID identifier of this MTMD file. Must be globally unique and MUST change, whenever a new file with differing information is written.
+|===
+
+[#sec-mtmdgeneralinformation]
+==== GeneralInformation
+
+The GeneralInformation element is used to encapsulate general information about the modeling task, which is not part of any specific phase or step.
+
+For the details of the GeneralInformation element structure and attributes see chapter <<sec-generalinformationtype>>.
+
+[#sec-mtmdanalysisphase]
+==== AnalysisPhase
+
+In the analysis phase, the modeling-relevant information is taken from the higher-level engineering process, i.e. typically the commissioning Credible Simulation Process, and the general requirements and objectives of the modeling task, e.g. KPIs and other criteria, are derived from it. It is important that at the end of the analysis phase the essential requirements and the objectives of the modeling task are fully and clearly understood.
+
+The AnalysisPhase element documents all relevant information.
+
+// TODO: Create figure MtmdAnalysisPhaseSchema.png
+[#im-mtmdanalysisphaseschema]
+.AnalysisPhase element structure and attributes
+image::MtmdAnalysisPhaseSchema.png[]
+
+The AnalysisPhase element is structured by the following subordinated element.
+
+[#tb-mtmdanalysisphasesubelements]
+.AnalysisPhase element structure
+[width="100%",options="header"]
+|===
+| Sub element name                 | Optional / Mandatory | Details
+| AnalyzeModelingTaskAndObjectives | Optional             | <<sec-steptype>>
+| VerifyAnalysis                   | Optional             | <<sec-steptype>>
+| GPhaseCommon                     | Mandatory            | <<sec-gphasecommon>>
+|===
+
+The AnalysisPhase element is associated with the following attributes.
+
+[#tb-mtmdanalysisphaseattributes]
+.AnalysisPhase element attributes
+[width="100%",options="header"]
+|===
+| Attribute name | Optional / Mandatory | Attribute description
+| id             | Optional             | This attribute gives the model element a file-wide unique id which can be referenced from other elements or via URI fragment identifier.
+| description    | Optional             | This attribute gives a human readable longer description of the model element, which can be shown to the user where appropriate.
+|===
+
+
+[#sec-mtmdrequirementsphase]
+==== RequirementsPhase
+
+In the requirements phase, the requirements of the modeling task that were agreed and defined in the analysis phase are broken down to the individual requirements for the simulation model, the parameters, the simulation environment, the simulation integration elements and the test cases. In addition, the requirements for quality assurance are specified, including company and domain-specific quality assurance requirements or requirements of quality standards such as ASPICE or ASIL. Finally, all requirements must be verified to ensure the integrity and consistency of the requirements.
+
+The RequirementsPhase element documents all relevant information.
+
+// TODO: Create figure MtmdRequirementsPhaseSchema.png
+[#im-mtmdrequirementsphaseschema]
+.RequirementsPhase element structure and attributes
+image::MtmdRequirementsPhaseSchema.png[]
+
+The RequirementsPhase element is structured by the following subordinated element.
+
+[#tb-mtmdrequirementsphasesubelements]
+.RequirementsPhase element structure
+[width="100%",options="header"]
+|===
+| Sub element name                        | Optional / Mandatory | Details
+| DefineModelRequirements                 | Optional             | <<sec-steptype>>
+| DefineParameterRequirements             | Optional             | <<sec-steptype>>
+| DefineSimulationEnvironmentRequirements | Optional             | <<sec-steptype>>
+| DefineSimulationIntegrationRequirements | Optional             | <<sec-steptype>>
+| DefineTestCaseRequirements              | Optional             | <<sec-steptype>>
+| DefineQualityAssuranceRequirements      | Optional             | <<sec-steptype>>
+| VerifyRequirements                      | Optional             | <<sec-steptype>>
+| GPhaseCommon                            | Mandatory            | <<sec-gphasecommon>>
+|===
+
+The RequirementsPhase element is associated with the following attributes.
+
+[#tb-mtmdrequirementsphaseattributes]
+.RequirementsPhase element attributes
+[width="100%",options="header"]
+|===
+| Attribute name | Optional / Mandatory | Attribute description
+| id             | Optional             | This attribute gives the model element a file-wide unique id which can be referenced from other elements or via URI fragment identifier.
+| description    | Optional             | This attribute gives a human readable longer description of the model element, which can be shown to the user where appropriate.
+|===
+
+
+[#sec-mtmddesignphase]
+==== DesignPhase
+
+In the design phase, the design specifications for the simulation model, the parameters, the modeling and simulation environment, the simulation integration and the test cases are derived from the requirements defined in the requirements phase. The design specification of the modeling and simulation environment can also be seen as the specification of its architecture (structure, interfaces, modules, workflow and data flow), while the design specification of the simulation integration defines how the models and their parametrization are implemented in the simulation environment, how the elements interact with each other, and how tests and simulations are initialized, performed and evaluated. In addition, the requirements of the quality assurance are transformed into design specifications. Finally, all design specifications must be verified to ensure the integrity and consistency of the specifications.
+
+The DesignPhase element documents all relevant information.
+
+// TODO: Create figure MtmdDesignPhaseSchema.png
+[#im-mtmddesignphaseschema]
+.DesignPhase element structure and attributes
+image::MtmdDesignPhaseSchema.png[]
+
+The DesignPhase element is structured by the following subordinated element.
+
+[#tb-mtmddesignphasesubelements]
+.DesignPhase element structure
+[width="100%",options="header"]
+|===
+| Sub element name                               | Optional / Mandatory | Details
+| DefineModelDesignSpecification                 | Optional             | <<sec-steptype>>
+| DefineParameterDesignSpecification             | Optional             | <<sec-steptype>>
+| DefineSimulationEnvironmentDesignSpecification | Optional             | <<sec-steptype>>
+| DefineSimulationIntegrationDesignSpecification | Optional             | <<sec-steptype>>
+| DefineTestCaseDesignSpecification              | Optional             | <<sec-steptype>>
+| DefineQualityAssuranceDesignSpecification      | Optional             | <<sec-steptype>>
+| VerifyDesignSpecification                      | Optional             | <<sec-steptype>>
+| GPhaseCommon                                   | Mandatory            | <<sec-gphasecommon>>
+|===
+
+The DesignPhase element is associated with the following attributes.
+
+[#tb-mtmddesignphaseattributes]
+.DesignPhase element attributes
+[width="100%",options="header"]
+|===
+| Attribute name | Optional / Mandatory | Attribute description
+| id             | Optional             | This attribute gives the model element a file-wide unique id which can be referenced from other elements or via URI fragment identifier.
+| description    | Optional             | This attribute gives a human readable longer description of the model element, which can be shown to the user where appropriate.
+|===
+
+
+[#sec-mtmdimplementationphase]
+==== ImplementationPhase
+
+In the implementation and validation phase, the simulation sub-models are implemented and integrated into the simulation model, the parameter structures and the infrastructure for handling parameter sets are implemented, the simulation environment modules, workflow and data flow are set up, and the test cases are implemented. The models with their parametrization and tests are then integrated into the simulation environment, and quality assurance is performed both for the individual elements and for their interaction. In addition, it must be determined by a quality verdict, according to the criticality of the modeling task, that the simulation setup with its models, test cases, parametrization and simulation environment meets all technical and quality requirements.
+
+The ImplementationPhase element documents all relevant information.
+
+// TODO: Create figure MtmdImplementationPhaseSchema.png
+[#im-mtmdimplementationphaseschema]
+.ImplementationPhase element structure and attributes
+image::MtmdImplementationPhaseSchema.png[]
+
+The ImplementationPhase element is structured by the following subordinated element.
+
+[#tb-mtmdimplementationphasesubelements]
+.ImplementationPhase element structure
+[width="100%",options="header"]
+|===
+| Sub element name                    | Optional / Mandatory | Details
+| ImplementModel                      | Optional             | <<sec-steptype>>
+| ImplementParameter                  | Optional             | <<sec-steptype>>
+| ImplementSimulationEnvironment      | Optional             | <<sec-steptype>>
+| ImplementTestCase                   | Optional             | <<sec-steptype>>
+| IntegrateSimulation                 | Optional             | <<sec-steptype>>
+| AssureSimulationSetupQuality        | Optional             | <<sec-steptype>>
+| DeriveSimulationSetupQualityVerdict | Optional             | <<sec-steptype>>
+| GPhaseCommon                        | Mandatory            | <<sec-gphasecommon>>
+|===
+
+The ImplementationPhase element is associated with the following attributes.
+
+[#tb-mtmdimplementationphaseattributes]
+.ImplementationPhase element attributes
+[width="100%",options="header"]
+|===
+| Attribute name | Optional / Mandatory | Attribute description
+| id             | Optional             | This attribute gives the model element a file-wide unique id which can be referenced from other elements or via URI fragment identifier.
+| description    | Optional             | This attribute gives a human readable longer description of the model element, which can be shown to the user where appropriate.
+|===
+
+[#sec-mtmdfulfillmentphase]
+==== FulfillmentPhase
+
+In the fulfillment phase, it is checked and decided whether the requirements and objectives of the modeling task have been fulfilled and whether the modeling task can be completed. This is done in coordination with the higher-level process, i.e. typically the Credible Simulation Process.
+
+The FulfillmentPhase element documents all relevant information.
+
+// TODO: Create figure MtmdFulfillmentPhaseSchema.png
+[#im-mtmdfulfillmentphaseschema]
+.FulfillmentPhase elements structure and attributes
+image::MtmdFulfillmentPhaseSchema.png[]
+
+The FulfillmentPhase element is structured by the following subordinated element.
+
+[#tb-mtmdfulfillmentphasesubelements]
+.FulfillmentPhase element structure
+[width="100%",options="header"]
+|===
+| Sub element name                   | Optional / Mandatory | Details
+| DecideModelingObjectiveFulfillment | Optional             | <<sec-steptype>>
+| GPhaseCommon                       | Mandatory            | <<sec-gphasecommon>>
+|===
+
+The FulfillmentPhase element is associated with the following attributes.
+
+[#tb-mtmdfulfillmentphaseattributes]
+.FulfillmentPhase element attributes
+[width="100%",options="header"]
+|===
+| Attribute name | Optional / Mandatory | Attribute description
+| id             | Optional             | This attribute gives the model element a file-wide unique id which can be referenced from other elements or via URI fragment identifier.
+| description    | Optional             | This attribute gives a human readable longer description of the model element, which can be shown to the user where appropriate.
+|===

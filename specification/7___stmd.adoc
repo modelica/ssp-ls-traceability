@@ -3,7 +3,7 @@
 
 The __Simulation Task Meta Data__ file (short: STMD file) is an implementation of a GlueParticle for simulation tasks. It is specified to support traceability, quality assurance and re-usability for simulation tasks in terms of a credible simulation process as it is specified in <<CSP>>. The following sub-chapters describe the structure of an STMD file.
 
-[#im-crediblesimulationprocess]
+[#im-stmdcrediblesimulationprocess]
 .Credible Simulation Process
 image::CredibleSimulationProcess.png[]
 
@@ -30,7 +30,7 @@ The SimulationTaskMetaData element is structured by following subordinated eleme
 | ExecutionPhase      | Optional             | <<sec-executionphase>>
 | EvaluationPhase     | Optional             | <<sec-evaluationphase>>
 | FulfillmentPhase    | Optional             | <<sec-fulfillmentphase>>
-| GElementCommon      | Mandatory            | <<sec-gphasecommon>>
+| GElementCommon      | Mandatory            | <<sec-gelementcommon>>
 |===
 
 The SimulationTaskMetaData element is associated with the following attributes.

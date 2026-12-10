@@ -16,28 +16,28 @@ resources in SSP 2.0 package files as a layered standard based on SSP
 2.0.
 
 By basing the packaging on the SSP standard, it is possible to treat
-DTMD/STMD containing SSP packages as normal SSP packages for use in tools
-that do not yet support DTMD/STMD-based work flows. Furthermore this
-approach simplifies the definition of DTMD/STMD-based packages by reusing
+DTMD/STMD/MTMD containing SSP packages as normal SSP packages for use in tools
+that do not yet support DTMD/STMD/MTMD-based work flows. Furthermore this
+approach simplifies the definition of DTMD/STMD/MTMD-based packages by reusing
 the built-in functionality of the SSP standard.
 
 === SSP 2.0
 
-Any DTMD/STMD-based package MUST be a valid _SSP 2.0_ <<SSP20>> or
+Any DTMD/STMD/MTMD-based package MUST be a valid _SSP 2.0_ <<SSP20>> or
 _SSP 1.0_ <<SSP10>> SSP archive.
 Inter alia this means that it MUST contain at least one SSD file named
 `SystemStructure.ssd` in the root of the archive, which MUST be a valid
 system structure description file. In phases of the decision or simulation
 task workflow where a proper system structure description has not yet been
 created, this CAN be a dummy file containing an otherwise empty system.
-Those cases will be recognizable by the content of the DTMD/STMD file.
+Those cases will be recognizable by the content of the DTMD/STMD/MTMD file.
 
 === DTMD File
 
 Any DTMD-based package MUST include an DTMD XML file under the `extra/org.ssp-standard.ssp-traceability.stmd/DecisionTask.dtmd` name.
 The file MUST be a valid DTMD file according to the specification below.
 
-A Decision Task Meta Data file (DTMD, file extension .stmd, MIME type
+A Decision Task Meta Data file (DTMD, file extension .dtmd, MIME type
 `application/x-dtmd-decisiontask`) MUST be a well-formed XML 1.0
 [XML10] file that conforms to the DTMD.xsd XML Schema distributed as
 part of this standard.  The file MUST use the UTF-8 encoding.
@@ -49,7 +49,7 @@ element, which gives overall information about the decision task
 described in this DTMD file.
 
 The DTMD file CAN reference any system structure descriptions that the
-simulation task is intended to use through `Resource` elements with the
+decision task is intended to use through `Resource` elements with the
 attribute `source` providing the URI to the SSD file. The relative URI
 resolution mechanisms are the same as for SSP generally, so that the
 URI will be resolved against the URI of the DTMD file as a base URI.
@@ -57,7 +57,7 @@ URI will be resolved against the URI of the DTMD file as a base URI.
 Hence a reference to the main SSD of an SSP package will be specified
 as
 
-`<stmd:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
+`<stc:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
 
 due to the relative location of the DTMD file.
 
@@ -69,8 +69,8 @@ elements if the meta data is only used in a meta data role.
 If meta data is intended to be carried in the purely SSP subset of the
 SSP package, then the following sections apply.
 
-The MIME type of STMD files is `application/x-dtmd-decisiontask`, the
-file name extension is `.stmd`.
+The MIME type of DTMD files is `application/x-dtmd-decisiontask`, the
+file name extension is `.dtmd`.
 
 === STMD File
 
@@ -97,7 +97,7 @@ URI will be resolved against the URI of the STMD file as a base URI.
 Hence a reference to the main SSD of an SSP package will be specified
 as
 
-`<stmd:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
+`<stc:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
 
 due to the relative location of the STMD file.
 
@@ -111,6 +111,46 @@ SSP package, then the following sections apply.
 
 The MIME type of STMD files is `application/x-stmd-simulationtask`, the
 file name extension is `.stmd`.
+
+=== MTMD File
+
+Any MTMD-based package MUST include an MTMD XML file under the `extra/org.ssp-standard.ssp-traceability.stmd/ModelingTask.mtmd` name.
+The file MUST be a valid MTMD file according to the specification below.
+
+A Modeling Task Meta Data file (MTMD, file extension .mtmd, MIME type
+`application/x-mtmd-modelingtask`) MUST be a well-formed XML 1.0
+[XML10] file that conforms to the MTMD.xsd XML Schema distributed as
+part of this standard.  The file MUST use the UTF-8 encoding.
+
+All MTMD-specific elements live in the `\http://ssp-standard.org/SSPTraceability1/ModelingTaskMetaData` namespace, nicknamed `mtmd` in this document.
+
+The root element of an MTMD file MUST be a `ModelingTaskMetaData`
+element, which gives overall information about the modeling task
+described in this MTMD file.
+
+The MTMD file CAN reference any system structure descriptions that the
+modeling task is intended to use through `Resource` elements with the
+attribute `source` providing the URI to the SSD file. The relative URI
+resolution mechanisms are the same as for SSP generally, so that the
+URI will be resolved against the URI of the MTMD file as a base URI.
+
+Hence a reference to the main SSD of an SSP package will be specified
+as
+
+`<stc:Resource source="../../SystemStructure.ssd" type="application/x-ssp-definition" kind="system"/>`
+
+due to the relative location of the MTMD file.
+
+Simulation model meta data and parameter meta data is referenced inside
+the MTMD file using either `Resource` records directly if the meta data
+is directly relevant, or through `MetaData` elements inside `Resource`
+elements if the meta data is only used in a meta data role.
+
+If meta data is intended to be carried in the purely SSP subset of the
+SSP package, then the following sections apply.
+
+The MIME type of MTMD files is `application/x-mtmd-modelingtask`, the
+file name extension is `.mtmd`.
 
 === SRMD
 

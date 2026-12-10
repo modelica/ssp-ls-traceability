@@ -1,8 +1,8 @@
-Document version: 1.0
+Document version: 1.1
 
-August 29, 2025
+XXX XX, 2027
 
-This document is release 1.0 of the SSP Layered Standard Traceability (SSP-LS-Traceability).
+This document is release 1.1 of the SSP Layered Standard Traceability (SSP-LS-Traceability).
 
 This specification, as well as supporting XML schema files, is provided on the SSP site (https://ssp-standard.org/).
 https://github.com/modelica/ssp-ls-traceability/releases[Releases] and https://github.com/modelica/ssp-ls-traceability/issues[issues] can be found on https://github.com/modelica/ssp-ls-traceability[github.com/modelica/ssp-ls-traceability].
@@ -16,7 +16,7 @@ History / Road Map
 [width="100%",cols="18%,12%,70%",]
 |===
 |Version |Date |Remarks
-|1.0      |2025-08-29 |Release 1.0 of SSP-LS-Traceability
+|1.1      |2027-XX-XX |Release 1.1 of SSP-LS-Traceability
 |===
 
 Please report issues that you find with this specification to map-ssp_projectlead@googlegroups.com.
@@ -25,7 +25,7 @@ Please report issues that you find with this specification to map-ssp_projectlea
 
 *License of this document*
 
-Copyright © 2016 – 2025 Modelica Association Project “SSP”
+Copyright © 2016 – 2027 Modelica Association Project “SSP”
 
 This document is provided “as is” without any warranty.
 It is licensed under the CC-BY-SA (Creative Commons Attribution-Sharealike 4.0 International) license, which is the license used by Wikipedia.
