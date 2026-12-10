@@ -83,14 +83,35 @@ For more information on the Credible Simulation Process, see <<CSP>>.
 [#sec-crediblemodelingprocess]
 === Credible Modeling Process (CMP)
 
-The Credible Simulation Process (CSP) provides the overall framework for conducting credible simulations. The specification and development of simulation models, their parameterization, 
-testing and the supporting tool environment can either be integral parts of the CSP or be organized as separate sub-processes, referred to as the Credible Modeling Process (CMP).
 
-A separate CMP is initiated by and coordinated with the higher-level CSP. It is particularly useful when modeling activities are performed independently of a specific simulation task, 
-when responsibilities are distributed between different partners (e.g. client and contractor), or when models are developed and qualified for reuse in model libraries.
+The Credible Simulation Process (CSP) provides the overall framework for conducting credible simulations. It covers the activities required to specify, prepare, execute and evaluate a simulation, 
+including the specification and development of simulation models, parameterization, tests and the supporting tool environment.
 
-The CMP provides a structured approach to specifying, developing, testing and qualifying simulation models. It ensures traceability between modeling requirements, 
-modeling activities and the resulting models, which are subsequently used within the CSP.
+Depending on the application scenario and organizational setup, these activities can either be performed as integral parts of the CSP or organized as separate, dedicated sub-processes, 
+referred to as the Credible Modeling Process (CMP). In the latter case, the CMP is initiated by and coordinated with the higher-level CSP.
+
+The CMP addresses the specification, development, adaptation, parameterization, testing and qualification of simulation models and their associated modeling environment. 
+It provides a structured approach to ensuring that models meet defined requirements and are suitable for their intended use in subsequent simulation tasks.
+
+A dedicated CMP is particularly useful in the following scenarios:
+
+* *Collaboration between partners:* Modeling activities are commissioned by a client and performed by a contractor or another partner. The CMP provides a common framework for specifying requirements, documenting activities and verifying the delivered modeling results.
+* *Model development independent of a specific simulation task:* Models are developed, maintained or qualified in advance and can subsequently be used in different simulation projects.
+* *Model libraries and model reuse:* Models are created, managed and qualified for repeated use. The CMP provides the information needed to assess their characteristics, quality and suitability for a particular application.
+* *Separation of responsibilities:* Modeling activities and simulation activities are performed by different organizational units, partners or tool environments and therefore require a clearly defined interface and traceability.
+
+[#im-cmpscenarios]
+.Credible Modeling Process application scenarios
+image::cmp-scenarios-compact.svg[]
+
+Whether modeling activities are handled directly within the CSP or through a separate CMP depends on the organizational context, the complexity of the modeling task, the distribution of responsibilities and the intended reuse of the models.
+
+The CMP is closely linked to the CSP. The CSP defines the simulation objectives and the requirements for the models needed to perform the simulation. The CMP addresses the corresponding modeling activities and provides the resulting models and associated information back to the CSP. This ensures traceability between the simulation objectives, model requirements, modeling activities and the models used in the simulation.
+
+The Modeling Task Meta Data (MTMD) file format specified in this document supports the documentation and exchange of information throughout the CMP. It provides a common structure for capturing modeling task information and establishing traceability between the commissioning of modeling activities, their execution and the resulting modeling deliverables.
+
+The Credible Modeling Process as part of the Credible Simulation Process Framework consists of five successive phases starting with the analysis of the modeling task through the definition of modeling requirements, the design specification and the implementation and validation of the simulation model until the decision is made whether the developed model meets the requirements and objectives of the modeling task and thus the modeling task can be completed.
+The Credible Modeling Process is triggered and initiated by a Modeling Request from a Credible Simulation Process, typically from its design or implementation phase, and ends with the Modeling Delivery back to it. <<im-crediblemodelingprocess>> illustrates this process.
 
 [#im-crediblemodelingprocess]
 .Credible Modeling Process
